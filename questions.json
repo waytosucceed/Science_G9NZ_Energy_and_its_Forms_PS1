@@ -1,0 +1,122 @@
+{
+  "heading": "G9NZ_Energy and its Forms",
+  "topics": [
+    {
+      "heading": "Energy and its Forms",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": [" Explain what gravitational potential energy is and write the formula used to calculate it. A 3 kg object is placed at a height of 10 m above the ground. Calculate its gravitational potential energy.  (3 marks)<br> "],
+          "text_area": "",
+          "answer": ["Gravitational potential energy is the energy stored in an object due to its height above the ground. <br>The higher the object, the greater its gravitational potential energy. <br>Formula: Gravitational potential energy (U) = mgh <br>m = mass of the object<br>h = height of the object from the ground<br>g = 9.8 m/sec2 = a constant value related to gravity "]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["A 3 kg object is placed at a height of 10 m above the ground. Calculate its gravitational potential energy.  (3 marks)<br>Given:<br>Mass of the object (m) = ______kg<br>Height (h) = ______m<br>g = ______m/s<sup>2</sup> <br><br>Calculation:<br>U = ______ x______ x______ <br><br>Final answer:<br>Gravitational potential energy of the object = ______J "],
+          "input": ["","","","","",""],
+          "answer": ["100","1","60","100","60","6000"]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": [" State the differences between kinetic energy and gravitational potential energy, along with suitable examples for each."],
+          "type": "table",
+          "table": {
+            "columns": ["Kinetic Energy","Gravitational Potential Energy"],
+            "rows": [
+              ["",""],
+              ["",""],
+              ["",""],
+              ["",""],
+              ["",""]
+            ]
+          },
+          "answer": [
+              ["Kinetic energy is the energy possessed by an object due to its motion. ","Potential energy is the energy stored in an object due to its position or condition."],
+              ["It is present only when the object is in motion. ","It can be present even when the object is at rest. "],
+              ["It increases if the speed of the object increases.","It increases if the height of the object increases."],
+              ["It depends on mass and speed. ","It depends on mass and height."],
+              ["Examples: a moving car, a rolling ball, flowing water etc.","Examples: a book on a shelf, water in a dam, a stretched spring etc."]
+          ]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": ["A book is placed on a table. Does the book have any energy? Explain your answer."],
+          "text_area": "",
+          "answer": ["Yes, the book has energy. Even though it is not moving, it has potential energy because it is at a height above the ground. This energy is stored due to its position and could be used if the book falls."]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+          "question": ["What type of energy is stored in food? Explain how it is useful to our body."],
+          "input": ["","","","","","","","","","","","","","",""],
+          "answer": ["Food stores chemical energy. This energy is released in our body during digestion and respiration. It helps us to move, do work, grow, and keep our body functioning properly (like breathing and keeping warm)."]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+          "question": ["Why does a stretched rubber band return to its original shape? Which type of energy is responsible for this?"],
+          "text_area": "",
+          "answer": ["A stretched rubber band returns to its original shape because it stores elastic potential energy when stretched. This stored energy creates a restoring force that pulls the rubber band back to its original shape when released."]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+           "question": ["What is potential energy? Describe the different types of potential energy with suitable examples. (5 marks)"],
+          "text_area": "",
+          "answer": ["Potential energy:<br>Potential energy is the energy stored in an object due to its position, shape, or condition. It has the ability to do work when released. <br>It can be further classified into three main types:<br><b>1. Elastic potential energy:</b> Elastic potential energy is the energy stored in an object when it is stretched or compressed. <br>So, when we stretch objects like a rubber band or a spring and then release them, the stored elastic potential energy is released, allowing them to return to their original shape. <br><b>Example:</b> A stretched rubber band or a compressed spring. <br><br><b>2. Gravitational potential energy (Gravitational energy):</b><br>Gravitational potential energy is the energy stored in an object because of its height above the ground. <br>It is represented by U, and it can be calculated using the formula: <br>Gravitational potential energy (U) = mgh <br>m = mass of the object<br>h = height of the object from the ground<br>g = 9.8 m/sec2 = a constant value related to gravity<br><b>Example:</b> A book on a shelf or water stored in a dam. <br><br><b>3. Chemical potential energy (chemical energy):</b> Chemical potential energy is the energy stored in substances due to their chemical composition. <br><b>Example:</b> When we eat food, our body breaks it down into simpler substances and releases energy, which we use to move, grow, and carry out daily activities. "]
+        },
+        {
+          "questionNo": 8,
+          "section": "short",
+          "marks": 3,
+          "question": ["A car with a mass of 150 kg is moving at a speed of 60 m/s. Calculate the kinetic energy of the car.   (3 marks)<br>Given:<br>Mass of the car (m) = ______ kg<br>Speed of the car (v) = ______ m/s <br>Formula:<br>Kinetic energy (K) = ______<br>Calculation:<br>K = ½ x______x(______)<sup>2</sup><br>      = ½ x ______x______x______<br>Final answer:<br>Kinetic energy of the car = ______ J"],
+           "input": ["","","","","","","","","","","","","","",""],
+          "answer": ["150","60","10","1","2","mv","150","60","150","60","60","270000"]
+        },
+        {
+          "questionNo": 9,
+          "section": "short",
+          "marks": 3,
+          "question": ["A ball of mass 500 g is held at a height of 5 m above the ground. Calculate the gravitational potential energy of the ball.  (3 marks)<br>Given:<br>Mass of the ball (m) = ______g = ______kg<br>Height (h) = ______m<br>g = _______m/s<sup>2</sup><br>Formula:<br>Gravitational potential energy (U) = ______x______x______<br>Calculation:<br>U =  ______x______x______<br>Final answer:<br>Gravitational potential energy of the ball = ______J <br>"],
+          "input": ["","","","","","","","","","","","","","",""],
+          "answer": ["500","0.5","5","9.8","m","g","h","0.5","9.8","5","24.5"]
+        },
+        {
+          "questionNo": 10,
+          "section": "short",
+          "marks": 3,
+          "question": ["An object of mass 12 kg is placed at a certain height above the ground. The gravitational potential energy of the object is 480 J. Calculate the height of the object above the ground. Use g=10 m/s<sup>2</sup> (5 marks)<br>Given:<br>Mass of the object (m) = ______kg<br>Gravitational potential energy (U) = ______J<br>g = ______m/s<sup>2</sup> <br>Formula:<br>Gravitational potential energy (U) = ______x______x______<br><br>Calculation:<br>______ =  ______x______x h<br><br>So, height (h) = ",{ "fraction": { "numerator": "______", "denominator": "______" } },"<br><br>Final answer:<br>Height of the object = ______ m"],
+          "input": ["","","","","","","","","","","","","","",""],
+          "answer": ["12","480","10","m","g","h","480","12","10","480","120","4"]
+        },
+        {
+          "questionNo": 11,
+          "section": "long",
+          "marks": 5,
+          "question": ["Describe nuclear energy and explain one useful application and one harmful effect of nuclear energy. (3 marks)"],
+           "text_area": "",
+          "answer": ["Nuclear energy: Nuclear energy is the energy stored inside the nucleus of an atom. <br>This energy is released when changes occur in the nucleus, such as when it splits or combines with another nucleus. During these processes, a very large amount of energy is released in a short time.<br>Nuclear energy has many uses in everyday life and science. One useful application is in nuclear power plants, where nuclear energy is used to produce electricity. <br>However, nuclear energy can also be harmful. Nuclear accidents or nuclear weapons can release harmful radiation, which can damage living things and the environment."]
+        },
+        {
+          "questionNo": 12,
+          "section": "long",
+          "marks": 5,
+          "question": ["What is a fire extinguisher? Explain the steps involved in using it to control or put out a fire safely. (3 marks)"],
+           "text_area": "",
+          "answer": ["A fire extinguisher is a safety device used to control or put out small fires in emergency situations. It contains substances like water, foam, powder, or gas that help stop the fire. <br>To use a fire extinguisher, the PASS method is followed:<br>1. First, pull the safety pin.<br>2. Then, aim the nozzle at the base of the fire.<br>3. Next, squeeze the handle to release the extinguishing agent.<br>4. Finally, sweep the nozzle from side to side until the fire is completely out."]
+        }
+      ]
+    }
+  ]
+}
